@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#0b1019">
+  <title>Stics — هوشمندتر بفروشید</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="ambient ambient-a"></div><div class="ambient ambient-b"></div>
+  <header class="topbar">
+    <a class="brand" href="#" onclick="showPage('landing');return false"><span class="brand-mark">S</span><span>STICS</span></a>
+    <nav><a href="#plans" onclick="showPage('landing')">پلن‌ها</a><a href="#about" onclick="showPage('landing')">درباره ما</a></nav>
+    <button class="btn btn-outline btn-small" onclick="showPage('auth')">ورود به پنل <span>↗</span></button>
+  </header>
+
+  <main id="landing" class="page active">
+    <section class="hero section-wrap">
+      <div class="hero-copy">
+        <div class="eyebrow"><i></i> INTELLIGENCE FOR E-COMMERCE</div>
+        <h1 class="hero-title"><span class="hero-s">S</span>tics<span class="gold-dot">.</span></h1>
+        <p class="hero-lead">داده‌های فروشگاهت را به <b>تصمیم‌های هوشمندانه</b> تبدیل کن.</p>
+        <p class="muted hero-desc">عملکرد فروشگاه آنلاین خود را یک‌جا ببین، رفتار مشتریان را بهتر بشناس و فرصت‌های رشد را قبل از رقبا پیدا کن.</p>
+        <div class="hero-actions"><button class="btn btn-gold" onclick="showPage('auth')">شروع تجربه Stics <span>←</span></button><a class="text-link" href="#plans">مشاهده پلن‌ها <span>↓</span></a></div>
+        <div class="hero-proof"><span class="proof-icon">✦</span><span>یک تصویر شفاف از تمام اتفاقات فروشگاهت</span></div>
+      </div>
+      <div class="hero-visual">
+        <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
+        <div class="hero-core"><span class="core-s">S</span><span class="core-caption">SMART COMMERCE</span></div>
+        <div class="float-card float-sales"><span class="float-label">فروش کل</span><strong>۲۴۸,۶۰۰,۰۰۰</strong><small class="positive">↗ ۱۸.۶٪ رشد</small></div>
+        <div class="float-card float-conv"><span class="mini-bars"><i></i><i></i><i></i><i></i><i></i><i></i></span><b>نرخ تبدیل</b><strong>۴.۸٪</strong></div>
+        <div class="sparkle sp1">✦</div><div class="sparkle sp2">✧</div>
+      </div>
+      <div class="scroll-hint"><span></span> برای کشف بیشتر اسکرول کنید</div>
+    </section>
+
+    <section id="plans" class="plans-section section-wrap">
+      <div class="section-kicker">PLANS THAT GROW WITH YOU</div><h2>پلن مناسب <em>رشد کسب‌وکار</em> شما</h2>
+      <p class="muted section-sub">از شناخت اولیه فروشگاه تا تحلیل عمیق و تصمیم‌سازی حرفه‌ای.</p>
+      <div class="plan-track"></div>
+      <div class="plans-grid">
+        <article class="plan-card"><div class="plan-top"><span class="plan-symbol">○</span><span class="plan-tag">برای شروع</span></div><h3>Free</h3><p>آشنایی با وضعیت کلی فروشگاه</p><div class="price">رایگان</div><ul><li>نمای کلی فروش</li><li>گزارش بازدید و سفارش</li><li>تحلیل محدود محصولات</li><li class="disabled">پیشنهاد هوشمند تخفیف</li></ul><button class="btn btn-outline full" onclick="choosePlan('Free')">انتخاب پلن</button></article>
+        <article class="plan-card"><div class="plan-top"><span class="plan-symbol">◇</span><span class="plan-tag">برای کسب‌وکارهای نوپا</span></div><h3>Silver</h3><p>شناخت بهتر مشتریان و محصولات</p><div class="price">اقتصادی</div><ul><li>تمام امکانات Free</li><li>تحلیل رفتار کاربران</li><li>گزارش محصولات</li><li class="disabled">پیش‌بینی موجودی</li></ul><button class="btn btn-outline full" onclick="choosePlan('Silver')">انتخاب پلن</button></article>
+        <article class="plan-card featured"><div class="popular">پیشنهاد Stics</div><div class="plan-top"><span class="plan-symbol">✧</span><span class="plan-tag">برای رشد سریع</span></div><h3>Gold</h3><p>تبدیل داده‌ها به فرصت‌های فروش</p><div class="price">حرفه‌ای</div><ul><li>تمام امکانات Silver</li><li>پیشنهادهای تخفیف</li><li>هشدار مدیریت موجودی</li><li>گزارش‌های مقایسه‌ای</li></ul><button class="btn btn-gold full" onclick="choosePlan('Gold')">انتخاب پلن</button></article>
+        <article class="plan-card diamond"><div class="plan-top"><span class="plan-symbol">✦</span><span class="plan-tag">تجربه کامل</span></div><h3>Diamond</h3><p>تصمیم‌سازی جامع برای فروشگاه</p><div class="price">کامل</div><ul><li>تمام امکانات Gold</li><li>تحلیل پیشرفته و سفارشی</li><li>پیش‌بینی روند فروش</li><li>پشتیبانی اولویت‌دار</li></ul><button class="btn btn-outline full" onclick="choosePlan('Diamond')">انتخاب پلن</button></article>
+      </div>
+    </section>
+
+    <section id="about" class="about-section section-wrap">
+      <div class="about-line"></div><div class="about-brand"><span class="brand-mark large">S</span><h2>STICS<span class="gold-dot">.</span></h2><small>SEE THE DATA. FIND THE GROWTH.</small></div>
+      <div class="about-copy"><div class="section-kicker">YOUR STORE, IN FOCUS</div><h2>فروشگاهت را فقط مدیریت نکن؛<br><em>هوشمندانه رشد بده.</em></h2><p class="muted">Stics داده‌های پراکنده فروشگاه آنلاین را به گزارشی قابل فهم تبدیل می‌کند؛ از فروش و موجودی تا رضایت و رفتار مشتری. با شناخت بهتر، تصمیم‌های دقیق‌تری بگیر.</p><button class="btn btn-gold" onclick="showPage('auth')">ورود / ساخت حساب <span>←</span></button></div>
+    </section>
+    <footer>© 2026 STICS <span>ساخته‌شده برای تصمیم‌های بهتر</span></footer>
+  </main>
+
+  <main id="auth" class="page auth-page">
+    <div class="auth-shell">
+      <div class="auth-aside"><a class="brand" href="#" onclick="showPage('landing');return false"><span class="brand-mark">S</span><span>STICS</span></a><div><div class="section-kicker">WELCOME TO SMARTER COMMERCE</div><h1>هر عدد،<br><em>یک فرصت رشد.</em></h1><p>به فضای تحلیل هوشمند فروشگاهت خوش آمدی.</p></div><div class="aside-foot">STICS · DATA-DRIVEN GROWTH</div></div>
+      <div class="auth-form-wrap"><button class="back-link" onclick="showPage('landing')">← بازگشت به صفحه اصلی</button><div class="auth-tabs"><button id="loginTab" class="active" onclick="setAuthMode('login')">ورود</button><button id="registerTab" onclick="setAuthMode('register')">ساخت حساب</button></div>
+        <form id="loginForm" onsubmit="login(event)"><h2>خوش برگشتی</h2><p class="muted">برای ادامه وارد حساب کاربری خود شو.</p><label>نام کاربری<input id="loginUser" required placeholder="نام کاربری"></label><label>رمز عبور<input id="loginPass" type="password" required placeholder="رمز عبور"></label><button class="btn btn-gold full submit-btn">ورود به پنل <span>←</span></button><p class="form-note">حساب نداری؟ <a onclick="setAuthMode('register')">ثبت‌نام کن</a></p></form>
+        <form id="registerForm" class="hidden" onsubmit="register(event)"><h2>حساب خودت را بساز</h2><p class="muted">شروع تحلیل هوشمند فروشگاه، از اینجا آغاز می‌شود.</p><div class="field-grid"><label>نام کاربری<input id="regUser" required minlength="3" placeholder="مثلاً maddy_shop"></label><label>ایمیل<input id="regEmail" type="email" required placeholder="name@example.com"></label><label>شماره تلفن<input id="regPhone" type="tel" required placeholder="09xxxxxxxxx"></label><label>رمز عبور<input id="regPass" type="password" required minlength="6" placeholder="حداقل ۶ کاراکتر"></label><label class="wide">تکرار رمز عبور<input id="regConfirm" type="password" required minlength="6" placeholder="رمز عبور را تکرار کن"></label></div><button class="btn btn-gold full submit-btn">ثبت‌نام و ساخت پنل <span>←</span></button><p class="form-note">قبلاً ثبت‌نام کردی؟ <a onclick="setAuthMode('login')">وارد شو</a></p></form>
+      </div>
+    </div>
+  </main>
+
+  <main id="workspace" class="page app-page">
+    <aside class="sidebar"><a class="brand side-brand" href="#" onclick="showPage('workspace');return false"><span class="brand-mark">S</span><span>STICS</span></a><div class="store-switch"><small>فروشگاه فعال</small><select id="storeSelect" onchange="selectStore(this.value)"></select></div><div class="side-label">WORKSPACE</div><nav class="side-nav">
+      <button class="active" data-view="overview" onclick="openView('overview',this)"><b>▦</b> نمای کلی</button><button data-view="products" onclick="openView('products',this)"><b>◇</b> محصولات</button><button data-view="behavior" onclick="openView('behavior',this)"><b>◉</b> تحلیل رفتار کاربران</button><button data-view="discounts" onclick="openView('discounts',this)"><b>✧</b> پیشنهادهای تخفیف</button><button data-view="inventory" onclick="openView('inventory',this)"><b>▤</b> مدیریت موجودی</button></nav><div class="side-bottom"><button data-view="settings" onclick="openView('settings',this)">⚙ تنظیمات</button><button data-view="help" onclick="openView('help',this)">? راهنما</button><button onclick="logout()">↪ خروج از حساب</button></div></aside>
+    <section class="dashboard-main"><header class="dash-top"><div><div class="crumb">فروشگاه‌ها / <b id="currentStoreName">فروشگاه نمونه</b></div><h1 id="viewTitle">نمای کلی</h1></div><div class="user-menu"><span class="live-dot"></span><span id="userWelcome">کاربر</span><button class="avatar" onclick="openView('settings')">U</button></div></header>
+      <section id="overviewView" class="view active">
+        <div id="noStores" class="panel no-stores hidden"><div class="empty-icon">◇</div><h2>هنوز فروشگاهی اضافه نکرده‌ای</h2><p class="muted">برای مشاهده گزارش‌ها، آدرس فروشگاه آنلاین خود را اضافه کن.</p><button class="btn btn-gold" onclick="addStore()">افزودن فروشگاه <span>←</span></button></div>
+        <div id="dashboardContent">
+        <div class="dash-intro"><div><h2>خلاصه عملکرد فروشگاه</h2><p class="muted">تصویر سریع و دقیق از وضعیت کسب‌وکارت در یک نگاه.</p></div><div class="range-control"><span>بازه تحلیل</span><select id="rangeSelect" onchange="renderDashboard()"><option value="روزانه">روزانه</option><option value="هفتگی" selected>هفتگی</option><option value="ماهانه">ماهانه</option><option value="سالانه">سالانه</option></select></div></div>
+        <div class="metrics-grid">
+          <article class="metric-card"><div class="metric-head"><span>مجموع فروش</span><i>↗</i></div><strong id="salesMetric">۲۴۸,۶۰۰,۰۰۰ <small>تومان</small></strong><div class="metric-foot positive">↑ ۱۸.۶٪ <span>نسبت به دوره قبل</span></div><div class="metric-spark">▁ ▂ ▃ ▂ ▄ ▅ ▆</div></article>
+          <article class="metric-card"><div class="metric-head"><span>بازدیدکنندگان</span><i>◉</i></div><strong id="visitorsMetric">۳۲,۸۴۰</strong><div class="metric-foot positive">↑ ۱۲.۲٪ <span>نسبت به دوره قبل</span></div><div class="metric-spark">▂ ▃ ▂ ▄ ▃ ▅ ▆</div></article>
+          <article class="metric-card"><div class="metric-head"><span>تعداد سفارش‌ها</span><i>▤</i></div><strong id="ordersMetric">۱,۴۸۶</strong><div class="metric-foot positive">↑ ۹.۴٪ <span>نسبت به دوره قبل</span></div><div class="metric-spark">▁ ▃ ▄ ▃ ▅ ▄ ▆</div></article>
+          <article class="metric-card"><div class="metric-head"><span>نرخ تبدیل</span><i>◎</i></div><strong id="conversionMetric">۴.۸٪</strong><div class="metric-foot negative">↓ ۰.۳٪ <span>نسبت به دوره قبل</span></div><div class="metric-spark">▆ ▅ ▄ ▅ ▃ ▄ ▂</div></article>
+        </div>
+        <div class="charts-grid"><article class="panel sales-panel"><div class="panel-heading"><div><h3>روند فروش و بازدید</h3><p class="muted">مقایسه تغییرات در بازه انتخاب‌شده</p></div><span class="chart-legend"><i></i> فروش <i class="legend-vis"></i> بازدید</span></div><div class="chart-area"><div class="y-labels"><span>۳۰۰م</span><span>۲۰۰م</span><span>۱۰۰م</span><span>۰</span></div><svg viewBox="0 0 700 220" preserveAspectRatio="none" role="img" aria-label="نمودار روند فروش و بازدید"><defs><linearGradient id="fillGold" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#c8a96e" stop-opacity=".3"/><stop offset="1" stop-color="#c8a96e" stop-opacity="0"/></linearGradient></defs><path class="gridline" d="M0 30H700 M0 85H700 M0 140H700 M0 195H700"/><path class="area" d="M0 170 C60 155 70 120 130 135 S220 95 270 115 S350 65 410 95 S500 48 550 72 S630 28 700 42 V210H0Z"/><path class="line-gold" d="M0 170 C60 155 70 120 130 135 S220 95 270 115 S350 65 410 95 S500 48 550 72 S630 28 700 42"/><path class="line-blue" d="M0 185 C65 175 75 155 130 165 S220 145 270 155 S350 120 410 135 S500 110 550 125 S630 85 700 95"/></svg><div class="x-labels"><span>شنبه</span><span>یکشنبه</span><span>دوشنبه</span><span>سه‌شنبه</span><span>چهارشنبه</span><span>پنجشنبه</span><span>جمعه</span></div></div></article>
+          <article class="panel performance-panel"><div class="panel-heading"><div><h3>ترکیب عملکرد</h3><p class="muted">وضعیت شاخص‌های کلیدی</p></div><span class="more">•••</span></div><div class="donut-wrap"><div class="donut"><div><strong>۸۶٪</strong><small>عملکرد کلی</small></div></div></div><div class="legend-list"><span><i class="dot-gold"></i> فروش هدفمند <b>۴۶٪</b></span><span><i class="dot-blue"></i> تعامل کاربران <b>۲۸٪</b></span><span><i class="dot-gray"></i> سایر شاخص‌ها <b>۲۶٪</b></span></div></article></div>
+        <div class="bottom-grid"><article class="panel"><div class="panel-heading"><div><h3>محصولات برتر</h3><p class="muted">بر اساس درآمد در این بازه</p></div><button class="subtle-btn" onclick="openView('products')">مشاهده همه ←</button></div><div class="product-table"><div class="table-row table-head"><span>محصول</span><span>فروش</span><span>تغییر</span></div><div class="table-row"><span><i class="product-thumb">01</i> هدفون بی‌سیم</span><b>۸۴,۵۰۰,۰۰۰</b><em class="positive">+۲۱٪</em></div><div class="table-row"><span><i class="product-thumb p2">02</i> ساعت هوشمند</span><b>۶۲,۲۰۰,۰۰۰</b><em class="positive">+۱۴٪</em></div><div class="table-row"><span><i class="product-thumb p3">03</i> اسپیکر قابل حمل</span><b>۴۱,۸۰۰,۰۰۰</b><em class="negative">−۳٪</em></div></div></article>
+          <article class="panel opportunities"><div class="panel-heading"><div><h3>فرصت‌های فروش</h3><p class="muted">پیشنهادهای قابل اقدام</p></div><span class="opportunity-icon">✧</span></div><div class="opportunity-item"><span class="op-icon">↗</span><div><b>فرصت افزایش فروش</b><p>بازدید هدفون بی‌سیم بالاست؛ کمپین محدود پیشنهاد می‌شود.</p></div></div><div class="opportunity-item"><span class="op-icon">!</span><div><b>نیاز به بررسی موجودی</b><p>موجودی ساعت هوشمند رو به کاهش است.</p></div></div><div class="opportunity-item"><span class="op-icon">◎</span><div><b>بهبود نرخ تبدیل</b><p>سبدهای خرید رهاشده را با پیام یادآوری پیگیری کن.</p></div></div></article></div>
+        <div class="insight-strip"><span>✦</span><div><b>بینش هوشمند Stics</b><p>در این بازه، رشد بازدید از رشد سفارش بیشتر بوده است. بهینه‌سازی صفحه محصول و فرایند پرداخت می‌تواند به افزایش نرخ تبدیل کمک کند.</p></div><span class="insight-tag">INSIGHT</span></div>
+        </div>
+      </section>
+      <section id="genericView" class="view"><div class="generic-panel panel"><div class="empty-icon">✧</div><h2 id="genericTitle">محصولات</h2><p id="genericDesc" class="muted">گزارش‌ها و ابزارهای این بخش در نسخه بعدی MVP تکمیل می‌شوند.</p><div class="placeholder-list"><span>نمایش اطلاعات نمونه</span><span>فیلتر و بازه زمانی</span><span>گزارش قابل توسعه</span></div></div></section>
+    </section>
+  </main>
+  <div id="toast" class="toast"></div>
+  <script src="app.js"></script>
+</body></html>
